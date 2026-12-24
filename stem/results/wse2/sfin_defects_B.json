@@ -1,0 +1,24 @@
+{
+ "model": "sfin_defects",
+ "data": "B",
+ "images": 211,
+ "vacancies": 164,
+ "full_columns": 7583,
+ "contraction_raw": -4.0404,
+ "contraction_raw_95": [
+  -4.5088,
+  -3.5058
+ ],
+ "contraction": -2.4575,
+ "contraction_95": [
+  -2.8133,
+  -2.1205
+ ],
+ "kept": 0.6082,
+ "kept_95": [
+  0.5669,
+  0.653
+ ],
+ "contrast_raw": -0.156,
+ "contrast_restored": -0.148
+}

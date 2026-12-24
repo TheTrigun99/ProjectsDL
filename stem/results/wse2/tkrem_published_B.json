@@ -1,0 +1,24 @@
+{
+ "model": "tkrem_published",
+ "data": "B",
+ "images": 211,
+ "vacancies": 164,
+ "full_columns": 7583,
+ "contraction_raw": -4.0404,
+ "contraction_raw_95": [
+  -4.5088,
+  -3.5058
+ ],
+ "contraction": -1.7631,
+ "contraction_95": [
+  -1.9954,
+  -1.5261
+ ],
+ "kept": 0.4364,
+ "kept_95": [
+  0.402,
+  0.4756
+ ],
+ "contrast_raw": -0.156,
+ "contrast_restored": 0.3127
+}

@@ -1,0 +1,24 @@
+{
+ "model": "unet_defects",
+ "data": "B",
+ "images": 211,
+ "vacancies": 164,
+ "full_columns": 7583,
+ "contraction_raw": -4.0404,
+ "contraction_raw_95": [
+  -4.5088,
+  -3.5058
+ ],
+ "contraction": -3.2576,
+ "contraction_95": [
+  -3.7078,
+  -2.789
+ ],
+ "kept": 0.8062,
+ "kept_95": [
+  0.7438,
+  0.874
+ ],
+ "contrast_raw": -0.156,
+ "contrast_restored": -0.0774
+}

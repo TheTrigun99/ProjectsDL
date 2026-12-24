@@ -1,0 +1,24 @@
+{
+ "model": "gaussian",
+ "data": "simulated",
+ "images": 107,
+ "vacancies": 5449,
+ "full_columns": 12059,
+ "contraction_raw": 0.5008,
+ "contraction_raw_95": [
+  0.4163,
+  0.5885
+ ],
+ "contraction": 0.7445,
+ "contraction_95": [
+  0.6587,
+  0.8336
+ ],
+ "kept": 1.4866,
+ "kept_95": [
+  1.3972,
+  1.5988
+ ],
+ "contrast_raw": 0.4782,
+ "contrast_restored": 0.4699
+}
