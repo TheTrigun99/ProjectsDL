@@ -1,0 +1,24 @@
+{
+ "model": "sffn_published",
+ "data": "B",
+ "images": 211,
+ "vacancies": 164,
+ "full_columns": 7583,
+ "contraction_raw": -4.0404,
+ "contraction_raw_95": [
+  -4.5088,
+  -3.5058
+ ],
+ "contraction": -0.5497,
+ "contraction_95": [
+  -0.6651,
+  -0.453
+ ],
+ "kept": 0.1361,
+ "kept_95": [
+  0.1175,
+  0.158
+ ],
+ "contrast_raw": -0.156,
+ "contrast_restored": 0.0026
+}

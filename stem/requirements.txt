@@ -1,0 +1,13 @@
+# versions used for the results, with Python 3.10
+numpy==1.26.4
+scipy==1.15.3
+matplotlib==3.10.9
+torch==2.14.0
+abtem==1.0.6
+ase==3.29.0
+scikit-image==0.25.2
+tifffile==2025.5.10
+onnxruntime==1.23.2
+# imported by the official code of SFIN, SFFN and SCGN
+kornia==0.8.2
+ptflops==0.7.5

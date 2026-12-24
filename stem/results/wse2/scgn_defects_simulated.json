@@ -1,0 +1,24 @@
+{
+ "model": "scgn_defects",
+ "data": "simulated",
+ "images": 107,
+ "vacancies": 5449,
+ "full_columns": 12059,
+ "contraction_raw": 0.5008,
+ "contraction_raw_95": [
+  0.4163,
+  0.5885
+ ],
+ "contraction": 0.6877,
+ "contraction_95": [
+  0.6086,
+  0.7701
+ ],
+ "kept": 1.3731,
+ "kept_95": [
+  1.2801,
+  1.4858
+ ],
+ "contrast_raw": 0.4782,
+ "contrast_restored": 0.31
+}

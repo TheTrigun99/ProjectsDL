@@ -1,0 +1,24 @@
+{
+ "model": "unet_perfect",
+ "data": "simulated",
+ "images": 107,
+ "vacancies": 5449,
+ "full_columns": 12059,
+ "contraction_raw": 0.5008,
+ "contraction_raw_95": [
+  0.4163,
+  0.5885
+ ],
+ "contraction": -0.7752,
+ "contraction_95": [
+  -0.8445,
+  -0.7006
+ ],
+ "kept": -1.5479,
+ "kept_95": [
+  -2.0042,
+  -1.2047
+ ],
+ "contrast_raw": 0.4782,
+ "contrast_restored": 0.6444
+}

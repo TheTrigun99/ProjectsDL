@@ -1,0 +1,24 @@
+{
+ "model": "sfin_published",
+ "data": "A",
+ "images": 107,
+ "vacancies": 1871,
+ "full_columns": 9843,
+ "contraction_raw": -4.3054,
+ "contraction_raw_95": [
+  -4.5237,
+  -4.0998
+ ],
+ "contraction": -4.5808,
+ "contraction_95": [
+  -4.7938,
+  -4.3802
+ ],
+ "kept": 1.064,
+ "kept_95": [
+  1.0527,
+  1.076
+ ],
+ "contrast_raw": 0.399,
+ "contrast_restored": 0.3901
+}

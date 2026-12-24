@@ -1,0 +1,24 @@
+{
+ "model": "sfin_perfect",
+ "data": "simulated",
+ "images": 107,
+ "vacancies": 5449,
+ "full_columns": 12059,
+ "contraction_raw": 0.5008,
+ "contraction_raw_95": [
+  0.4163,
+  0.5885
+ ],
+ "contraction": -0.043,
+ "contraction_95": [
+  -0.0707,
+  -0.0154
+ ],
+ "kept": -0.0858,
+ "kept_95": [
+  -0.1655,
+  -0.0264
+ ],
+ "contrast_raw": 0.4782,
+ "contrast_restored": 0.5228
+}
